@@ -12,7 +12,7 @@ namespace Jogo21
     public partial class Form1 : Form
     {
         private const double ProporcaoCarta = 338.0 / 489.0;
-        private const int EspacoEntreCartas = 12;
+        private const int EspacoEntreCartas = 15;
 
         private Jogo jogo;
 
@@ -79,7 +79,7 @@ namespace Jogo21
 
         private void AtualizarMensagem()
         {
-            lblMensagem.ForeColor = Color.White;
+            lblMensagem.ForeColor = Color.Pink;
 
             switch (jogo.Estado)
             {
@@ -97,7 +97,7 @@ namespace Jogo21
                     lblMensagem.Text = DescreverResultado();
                     lblMensagem.ForeColor = jogo.Resultado == Resultado.VitoriaJogador
                         ? Color.Gold
-                        : Color.LightSalmon;
+                        : Color.BlueViolet;
                     break;
             }
         }
@@ -106,22 +106,22 @@ namespace Jogo21
         {
             if (jogo.Jogador.Estourou)
             {
-                return "Você ultrapassou 21. A banca venceu!";
+                return "Você ultrapassou 21, seu BURRO. A banca venceu!";
             }
 
             if (jogo.Banca.Estourou)
             {
-                return "A banca ultrapassou 21. Você venceu!";
+                return "A banca ultrapassou 21. Você venceu! DEU SORTE";
             }
 
             if (jogo.Jogador.Pontos == jogo.Banca.Pontos)
             {
-                return "Empate em " + jogo.Banca.Pontos + ". A vitória é da banca!";
+                return "Empate em " + jogo.Banca.Pontos + ". A vitória é da banca! OTÁRIO";
             }
 
             return jogo.Resultado == Resultado.VitoriaJogador
-                ? "Você venceu!"
-                : "A banca venceu!";
+                ? "Você venceu! PARABAINS"
+                : "A banca venceu! FRACASSADO";
         }
 
         private void MostrarCartas(Panel painel, IReadOnlyList<Carta> cartas,
@@ -167,6 +167,11 @@ namespace Jogo21
             }
 
             painel.ResumeLayout();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
