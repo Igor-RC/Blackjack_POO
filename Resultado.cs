@@ -1,7 +1,7 @@
 ﻿namespace Jogo21
 {
     /// <summary>
-    /// Resultado da partida. Não existe empate: ele é vitória da banca.
+    /// resultado da partida. nao existe empate: ele e vitoria da banca.
     /// </summary>
     internal enum Resultado
     {
