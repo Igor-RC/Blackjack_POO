@@ -3,14 +3,12 @@ using System.Collections.Generic;
 
 namespace Jogo21
 {
-    /// <summary>
-    /// Participante do jogo: guarda a mão de cartas e calcula os pontos.
-    /// </summary>
+    // participante do jogo: guarda a mao de cartas e calcula os pontos
     internal class Jogador
     {
         public const int Limite = 21;
 
-        // Encapsulamento: somente a própria classe altera a lista.
+        // encapsulamento: somente a propria classe altera a lista
         private readonly List<Carta> mao = new List<Carta>();
 
         public int Pontos
@@ -33,18 +31,14 @@ namespace Jogo21
             mao.Add(carta);
         }
 
-        /// <summary>
-        /// Devolve as cartas da mão em uma lista somente para leitura.
-        /// </summary>
+        // devolve as cartas da mão em uma lista somente para leitura
         public IReadOnlyList<Carta> ObterCartas()
         {
             return mao.AsReadOnly();
         }
 
-        /// <summary>
-        /// Soma as cartas contando cada Ás como 1. Depois, se houver um Ás
-        /// e não ultrapassar 21, um deles passa a valer 11 (soma mais 10).
-        /// </summary>
+        // soma as cartas contando cada AS como 1. depois, se houver um AS
+        // e não ultrapassar 21, um deles passa a valer 11 (soma mais 10)
         protected static int CalcularPontos(IEnumerable<Carta> cartas)
         {
             int total = 0;
