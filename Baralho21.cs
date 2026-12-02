@@ -2,16 +2,12 @@
 
 namespace Jogo21
 {
-    /// <summary>
-    /// Baralho de 52 cartas do jogo de 21.
-    /// Herda a construção e o embaralhamento da classe Baralho
-    /// e acrescenta a retirada de cartas.
-    /// </summary>
+    // baralho de 52 cartas do jogo de 21
     internal class Baralho21 : Baralho
     {
         public Baralho21()
         {
-            // O construtor da classe Baralho já montou as cartas.
+            // o construtor da classe Baralho ja montou as cartas
             embaralha();
         }
 
@@ -20,9 +16,7 @@ namespace Jogo21
             get { return cartas.Length; }
         }
 
-        /// <summary>
-        /// Retira e devolve a carta do topo do baralho.
-        /// </summary>
+        // retira e devolve a carta do topo do baralho
         public Carta PegarCarta()
         {
             if (cartas.Length == 0)
