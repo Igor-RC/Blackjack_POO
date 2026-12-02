@@ -1,8 +1,6 @@
 ﻿namespace Jogo21
 {
-    /// <summary>
-    /// resultado da partida. nao existe empate: ele e vitoria da banca.
-    /// </summary>
+    // resultado da partida. nao existe empate: ele e vitoria da banca
     internal enum Resultado
     {
         EmAndamento,
