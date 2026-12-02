@@ -6,15 +6,13 @@ using System.Windows.Forms;
 
 namespace Jogo21
 {
-    /// <summary>
-    /// Relaciona cada carta com o arquivo de imagem da pasta deck_2.
-    /// </summary>
+    // relaciona cada carta com o arquivo de imagem da pasta deck_2
     internal static class ImagemCarta
     {
         private static readonly string Pasta =
             Path.Combine(Application.StartupPath, "deck_2");
 
-        // Cada imagem é lida do disco uma única vez e depois reaproveitada.
+        // cada imagem e lida do disco uma única vez e depois reaproveitada
         private static readonly Dictionary<string, Image> Carregadas =
             new Dictionary<string, Image>();
 
