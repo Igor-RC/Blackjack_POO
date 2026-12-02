@@ -2,7 +2,6 @@
 
 namespace Jogo21
 {
-   
     // controla uma partida: baralho, participantes, turnos e vencedor
     // nao conhece nada sobre a tela
 
