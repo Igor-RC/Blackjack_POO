@@ -5,9 +5,7 @@ namespace Jogo21
 {
     internal static class Program
     {
-        /// <summary>
-        /// ponto de entrada principal para o aplicativo
-        /// </summary>
+        // ponto de entrada principal para o aplicativo
         [STAThread]
         static void Main()
         {
