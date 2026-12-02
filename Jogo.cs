@@ -2,10 +2,10 @@
 
 namespace Jogo21
 {
-    /// <summary>
-    /// Controla uma partida: baralho, participantes, turnos e vencedor.
-    /// Não conhece nada sobre a tela.
-    /// </summary>
+   
+    // controla uma partida: baralho, participantes, turnos e vencedor
+    // nao conhece nada sobre a tela
+
     internal class Jogo
     {
         private const int CartasIniciais = 2;
@@ -31,10 +31,10 @@ namespace Jogo21
 
         public Resultado Resultado { get; private set; }
 
-        /// <summary>
-        /// O jogador pede uma carta. Se passar de 21, perde na hora;
-        /// se fizer exatamente 21, a vez passa para a banca.
-        /// </summary>
+  
+        // o jogador pede uma carta, se passar de 21, perde na hora
+        // se fizer exatamente 21, a vez passa para a banca
+   
         public void PedirCarta()
         {
             ExigirEstado(EstadoJogo.VezDoJogador);
@@ -51,9 +51,9 @@ namespace Jogo21
             }
         }
 
-        /// <summary>
-        /// O jogador encerra a sua jogada e passa a vez para a banca.
-        /// </summary>
+  
+        // o jogador encerra a sua jogada e passa a vez para a banca
+ 
         public void Parar()
         {
             ExigirEstado(EstadoJogo.VezDoJogador);
@@ -61,10 +61,8 @@ namespace Jogo21
             Estado = EstadoJogo.VezDaBanca;
         }
 
-        /// <summary>
-        /// Executa UM passo da vez da banca: pede uma carta ou, se já não
-        /// precisar, encerra a partida. Assim a tela mostra cada carta.
-        /// </summary>
+        // executa UM passo da vez da banca: pede uma carta ou, se já não
+        // precisar, encerra a partida. assim a tela mostra cada carta
         public void JogadaDaBanca()
         {
             ExigirEstado(EstadoJogo.VezDaBanca);
@@ -87,7 +85,7 @@ namespace Jogo21
                 Banca.ReceberCarta(baralho.PegarCarta());
             }
 
-            // 21 já nas cartas iniciais: o jogador para automaticamente.
+            // 21 já nas cartas iniciais: o jogador para automaticamente
             if (Jogador.Pontos == Jogador.Limite)
             {
                 Parar();
@@ -101,7 +99,7 @@ namespace Jogo21
                 return Resultado.VitoriaJogador;
             }
 
-            // Inclui o empate.
+            // inclui o empate.
             return Resultado.VitoriaBanca;
         }
 
