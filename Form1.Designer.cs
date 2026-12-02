@@ -33,9 +33,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
-            // 
+            
             // lblBanca
-            // 
+            
             this.lblBanca.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
             this.lblBanca.ForeColor = System.Drawing.Color.White;
             this.lblBanca.Location = new System.Drawing.Point(20, 12);
@@ -43,16 +43,16 @@
             this.lblBanca.Size = new System.Drawing.Size(860, 30);
             this.lblBanca.TabIndex = 0;
             this.lblBanca.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
+            
             // pnlBanca
-            // 
+            
             this.pnlBanca.Location = new System.Drawing.Point(20, 46);
             this.pnlBanca.Name = "pnlBanca";
             this.pnlBanca.Size = new System.Drawing.Size(860, 190);
             this.pnlBanca.TabIndex = 1;
-            // 
+            
             // lblMensagem
-            // 
+            
             this.lblMensagem.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
             this.lblMensagem.ForeColor = System.Drawing.Color.White;
             this.lblMensagem.Location = new System.Drawing.Point(20, 248);
@@ -60,9 +60,9 @@
             this.lblMensagem.Size = new System.Drawing.Size(860, 52);
             this.lblMensagem.TabIndex = 2;
             this.lblMensagem.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
+            
             // lblJogador
-            // 
+            
             this.lblJogador.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
             this.lblJogador.ForeColor = System.Drawing.Color.White;
             this.lblJogador.Location = new System.Drawing.Point(20, 312);
@@ -70,16 +70,16 @@
             this.lblJogador.Size = new System.Drawing.Size(860, 30);
             this.lblJogador.TabIndex = 3;
             this.lblJogador.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
+            
             // pnlJogador
-            // 
+            
             this.pnlJogador.Location = new System.Drawing.Point(20, 346);
             this.pnlJogador.Name = "pnlJogador";
             this.pnlJogador.Size = new System.Drawing.Size(860, 190);
             this.pnlJogador.TabIndex = 4;
-            // 
+            
             // btnPedirCarta
-            // 
+            
             this.btnPedirCarta.BackColor = System.Drawing.Color.WhiteSmoke;
             this.btnPedirCarta.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnPedirCarta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -92,9 +92,9 @@
             this.btnPedirCarta.Text = "Pedir Carta";
             this.btnPedirCarta.UseVisualStyleBackColor = false;
             this.btnPedirCarta.Click += new System.EventHandler(this.btnPedirCarta_Click);
-            // 
+            
             // btnParar
-            // 
+            
             this.btnParar.BackColor = System.Drawing.Color.WhiteSmoke;
             this.btnParar.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnParar.BackgroundImage")));
             this.btnParar.Cursor = System.Windows.Forms.Cursors.Hand;
@@ -108,9 +108,9 @@
             this.btnParar.Text = "Parar";
             this.btnParar.UseVisualStyleBackColor = false;
             this.btnParar.Click += new System.EventHandler(this.btnParar_Click);
-            // 
+            
             // btnReiniciar
-            // 
+            
             this.btnReiniciar.BackColor = System.Drawing.Color.WhiteSmoke;
             this.btnReiniciar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnReiniciar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -123,14 +123,14 @@
             this.btnReiniciar.Text = "Reiniciar Jogo";
             this.btnReiniciar.UseVisualStyleBackColor = false;
             this.btnReiniciar.Click += new System.EventHandler(this.btnReiniciar_Click);
-            // 
+            
             // tmrBanca
-            // 
+            
             this.tmrBanca.Interval = 1000;
             this.tmrBanca.Tick += new System.EventHandler(this.tmrBanca_Tick);
-            // 
+            
             // pictureBox1
-            // 
+            
             this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
             this.pictureBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
@@ -140,9 +140,9 @@
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 8;
             this.pictureBox1.TabStop = false;
-            // 
+            
             // pictureBox2
-            // 
+            
             this.pictureBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.BackgroundImage")));
             this.pictureBox2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
@@ -152,9 +152,9 @@
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 9;
             this.pictureBox2.TabStop = false;
-            // 
+            
             // Form1
-            // 
+            
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.HotPink;
