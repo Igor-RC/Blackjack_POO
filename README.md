@@ -1,4 +1,9 @@
 # Prévia do vídeo! 
+
+## Como executar
+
+Extraia o .ZIP em uma pasta. Pelo Visual Studio: abra `Jogo21.sln` e pressione **F5**.
+
 ## O vídeo completo pode ser baixado ou acessado na pasta do Google Drive.
 Link da pasta: https://drive.google.com/drive/folders/1S-HhqjiXriPpyEBsqTonPZlwYzCkefry?usp=sharing
 
