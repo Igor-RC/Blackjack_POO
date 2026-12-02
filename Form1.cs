@@ -5,10 +5,8 @@ using System.Windows.Forms;
 
 namespace Jogo21
 {
-    /// <summary>
-    /// Interface gráfica: recebe os cliques e mostra a situação do jogo.
-    /// As regras ficam na classe Jogo.
-    /// </summary>
+    // interface grafica: recebe os cliques e mostra a situacao do jogo
+    // as regras ficam na classe jogo
     public partial class Form1 : Form
     {
         private const double ProporcaoCarta = 338.0 / 489.0;
@@ -39,7 +37,7 @@ namespace Jogo21
             IniciarPartida();
         }
 
-        // A cada intervalo do Timer, a banca faz um passo da sua jogada.
+        // a cada intervalo do timer, a banca faz um passo da sua jogada
         private void tmrBanca_Tick(object sender, EventArgs e)
         {
             if (jogo.Estado == EstadoJogo.VezDaBanca)
@@ -60,7 +58,7 @@ namespace Jogo21
         {
             bool vezDoJogador = jogo.Estado == EstadoJogo.VezDoJogador;
 
-            // A segunda carta da banca fica virada durante a vez do jogador.
+            // a segunda carta da banca fica virada durante a vez do jogador
             MostrarCartas(pnlBanca, jogo.Banca.ObterCartas(), vezDoJogador);
             MostrarCartas(pnlJogador, jogo.Jogador.ObterCartas(), false);
 
@@ -129,7 +127,7 @@ namespace Jogo21
         {
             painel.SuspendLayout();
 
-            // Remove as imagens da atualização anterior.
+            // remove as imagens da atualizacao anterior
             while (painel.Controls.Count > 0)
             {
                 painel.Controls[0].Dispose();
@@ -138,7 +136,7 @@ namespace Jogo21
             int altura = painel.ClientSize.Height;
             int largura = (int)(altura * ProporcaoCarta);
 
-            // Distância entre cartas: se não couberem lado a lado, sobrepõe.
+            // distancia entre cartas: se nao couber lado a lado, sobrepoe
             int passo = largura + EspacoEntreCartas;
             if (cartas.Count > 1)
             {
@@ -146,7 +144,7 @@ namespace Jogo21
                 passo = Math.Min(passo, passoMaximo);
             }
 
-            // Centraliza o conjunto no painel.
+            // centraliza o conjunto no painel
             int larguraTotal = largura + passo * (cartas.Count - 1);
             int inicio = (painel.ClientSize.Width - larguraTotal) / 2;
 
