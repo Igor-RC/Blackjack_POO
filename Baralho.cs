@@ -34,7 +34,6 @@ namespace Jogo21
 
         public void embaralha()
         { 
-            // Algoritmo de Fisher-Yates para geração de n números aleatórios
             Random rnd = new Random();
             int i = 0;
 
@@ -70,8 +69,7 @@ namespace Jogo21
         public void setCartas(Carta[] novoBaralho)
         {
             this.cartas = novoBaralho;
-            //for(int i = 0; i < this.cartas.Length; i++)
-                //this.cartas[i] = novoBaralho[i];
+            
         }
 
         public virtual string mostraCartas()
